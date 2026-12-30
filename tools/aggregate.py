@@ -21,7 +21,8 @@ EXCLUDE = re.compile(
     r"(?i)(?:\bCN\b|China|中国|\bHK\b|Hong.?Kong|香港|\bMO\b|Macau|Macao|澳门|"
     r"\bRU\b|Russia|俄罗斯|\bBY\b|Belarus|白俄罗斯|\bIR\b|Iran|伊朗|"
     r"\bKP\b|North.?Korea|朝鲜|\bSY\b|Syria|叙利亚|\bCU\b|Cuba|古巴|"
-    r"\bVE\b|Venezuela|委内瑞拉|Germany|德国|法兰克福|DE_|undefined|未知|unknown|其他|测试|test)")
+    r"\bVE\b|Venezuela|委内瑞拉|🇩🇪|Germany|Deutschland|德国|法兰克福|"
+    r"Frankfurt|Berlin|Munich|München|Hamburg|DE[-_]|🇰🇷|Korea|韩国|首尔|Seoul|KR[-_]|undefined|未知|unknown|其他|测试|test)")
 # Whitelist (user 2026-12-28: safety first, US + allies only)
 WHITELIST = re.compile(
     r"(?i)(?:US|USA|United States|美国|CA|Canada|加拿大|"
@@ -36,11 +37,11 @@ WHITELIST = re.compile(
     r"LT|Lithuania|立陶宛|LV|Latvia|拉脱维亚|EE|Estonia|爱沙尼亚|"
     r"IS|Iceland|冰岛|LU|Luxembourg|卢森堡|MT|Malta|马耳他|"
     r"CY|Cyprus|塞浦路斯|UA|Ukraine|乌克兰|"
-    r"JP|Japan|日本|KR|Korea|韩国|TW|Taiwan|台湾|"
+    r"JP|Japan|日本|TW|Taiwan|台湾|"
     r"SG|Singapore|新加坡|AU|Australia|澳大利亚|NZ|New Zealand|新西兰|"
     r"PH|Philippines|菲律宾|TH|Thailand|泰国|MY|Malaysia|马来西亚|"
     r"VN|Vietnam|越南|IN|India|印度|ID|Indonesia|印度尼西亚|"
-    r"🇺🇸|🇨🇦|🇬🇧|🇫🇷|🇳🇱|🇮🇹|🇪🇸|🇨🇭|🇸🇪|🇳🇴|🇩🇰|🇫🇮|🇵🇱|🇷🇴|🇨🇿|🇦🇹|🇧🇪|🇮🇪|🇵🇹|🇬🇷|🇭🇺|🇧🇬|🇭🇷|🇸🇰|🇸🇮|🇱🇹|🇱🇻|🇪🇪|🇮🇸|🇱🇺|🇲🇹|🇨🇾|🇺🇦|🇯🇵|🇰🇷|🇹🇼|🇸🇬|🇦🇺|🇳🇿|🇵🇭|🇹🇭|🇲🇾|🇻🇳|🇮🇳|🇮🇩)")
+    r"🇺🇸|🇨🇦|🇬🇧|🇫🇷|🇳🇱|🇮🇹|🇪🇸|🇨🇭|🇸🇪|🇳🇴|🇩🇰|🇫🇮|🇵🇱|🇷🇴|🇨🇿|🇦🇹|🇧🇪|🇮🇪|🇵🇹|🇬🇷|🇭🇺|🇧🇬|🇭🇷|🇸🇰|🇸🇮|🇱🇹|🇱🇻|🇪🇪|🇮🇸|🇱🇺|🇲🇹|🇨🇾|🇺🇦|🇯🇵|🇹🇼|🇸🇬|🇦🇺|🇳🇿|🇵🇭|🇹🇭|🇲🇾|🇻🇳|🇮🇳|🇮🇩)")
 KEEP = 300
 
 def fetch(url):
