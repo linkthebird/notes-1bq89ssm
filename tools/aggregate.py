@@ -189,6 +189,9 @@ def main(out_path):
     # client url-test groups do real selection.
     by_src = {}
     for p in uniq: by_src.setdefault(p.get("_src", 99), []).append(p)
+    # Prefer hysteria2 within each source (user 2026-12-30: more stable)
+    for src in by_src:
+        by_src[src].sort(key=lambda p: 0 if p.get('type')=='hysteria2' else 1)
     alive = []
     while len(alive) < KEEP and any(by_src.values()):
         for src in sorted(by_src):
