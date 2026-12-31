@@ -6,16 +6,11 @@ import sys, time, urllib.parse, urllib.request
 import yaml
 
 SOURCES = [
-    "https://raw.githubusercontent.com/kooker/FreeSubsCheck/main/mihomo.yaml",
-    "https://radarhub.top/clash.yaml",
     "https://anaer.github.io/Sub/proxies.yaml",
     "https://raw.githubusercontent.com/go4sharing/sub/main/sub.yaml",
+    "https://radarhub.top/clash.yaml",
     "https://sunmiao4458.github.io/free-proxy-airport/clash.yaml",
-    "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml",
-    "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub",
-    "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/sub/sub_merge.txt",
-    "https://raw.githubusercontent.com/ts-sf/fly/main/clash",
-    "https://raw.githubusercontent.com/ripaojiedian/freenode/main/clash",
+    "https://raw.githubusercontent.com/kooker/FreeSubsCheck/main/mihomo.yaml",
 ]
 EXCLUDE = re.compile(
     r"(?i)(?:\bCN\b|China|中国|\bHK\b|Hong.?Kong|香港|\bMO\b|Macau|Macao|澳门|"
