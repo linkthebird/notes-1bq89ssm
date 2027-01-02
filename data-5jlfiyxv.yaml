@@ -14,13 +14,11 @@ proxies:
   password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
   cipher: chacha20-ietf-poly1305
   delay: 712
-- name: 🇫🇷 France 01
+- name: 🇳🇱 Netherlands 02
   type: hysteria2
-  server: 2001:bc8:32d7:17b::5
-  port: 22000
-  password: dongtaiwang.com
-  sni: www.microsoft.com
-  skip-cert-verify: true
+  server: promo.betust.net
+  port: 443
+  password: d4ca9415f0eac7897472e1e5b86d2e96
 - name: 🇺🇸 美国 | USA 21
   server: yukari.leeinx.com
   port: 443
@@ -32,23 +30,20 @@ proxies:
   obfs: salamander
   obfs-password: BD3BPJD7nH9xwVpq5flKpxK7p2q_7s1g2RPdCUH3b6B5NAcvmR8Hl-EjReSGD3hC
 - alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: none
-  name: 🇪🇪EE_1|1.9MB/s
-  network: xhttp
-  port: 8443
-  server: 132.243.65.220
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  xhttp-opts:
-    mode: packet-up
-    path: /connect
-  xudp: true
-  servername: ee3.relayhub.icu
+  - h3
+  auth_str: dongtaiwang.com
+  down: '20'
+  name: 🇺🇸US_1|862KB/s
+  obfs: ''
+  port: 20022
+  protocol: udp
+  server: 137.175.82.42
+  skip-cert-verify: true
+  sni: ''
+  type: hysteria
+  up: '20'
+  disable-sni: true
+  auth-str: dongtaiwang.com
 - name: 罗马尼亚-002 |2.3MB/s|TK-RO|GPT⁺-RO|GM-RO
   type: http
   server: 193.176.84.17
@@ -64,12 +59,13 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
   delay: 543
-- name: 🇳🇱 Netherlands 21
+- name: 🇳🇱 Netherlands 08
   type: hysteria2
-  server: promo.betust.net
-  port: 443
-  password: d4ca9415f0eac7897472e1e5b86d2e96
-  sni: promo.betust.net
+  server: 171.22.183.158
+  port: 42848
+  password: 04920673-035c-410d-94e4-5b1469d3fb6f
+  sni: 171.22.183.158
+  skip-cert-verify: true
 - name: 🇺🇸 美国 | USA 17
   server: 198.44.19.125
   port: 8444
@@ -83,17 +79,16 @@ proxies:
 - alpn:
   - h3
   auth_str: dongtaiwang.com
-  down: '20'
-  name: 🇺🇸US_1|1.4MB/s
+  down: '55'
+  name: 🇺🇸US_3|894KB/s
   obfs: ''
-  port: 35678
+  port: 25671
   protocol: ''
-  server: 204.202.24.22
+  server: 137.175.82.41
   skip-cert-verify: true
-  sni: ''
+  sni: bing.com
   type: hysteria
-  up: '20'
-  disable-sni: true
+  up: '11'
   auth-str: dongtaiwang.com
 - name: 罗马尼亚-003 |1.4MB/s
   type: http
@@ -116,12 +111,12 @@ proxies:
   tls: true
   skip-cert-verify: true
   delay: 2618
-- name: 🇨🇭 Switzerland 02
+- name: 🇳🇱 Netherlands 09
   type: hysteria2
-  server: 140.238.213.114
-  port: 50160
-  password: 84a506ca5aca505696a454d828420b3f
-  skip-cert-verify: true
+  server: 50.7.38.243
+  port: 443
+  password: d4ca9415f0eac7897472e1e5b86d2e96
+  sni: promo.betust.net
 - name: 🇺🇸 美国 | USA 22
   server: 64.83.31.233
   port: 8443
@@ -130,21 +125,22 @@ proxies:
   auth: 35a9ecb40902c0046d5e3288fdd209a6
   sni: 64.83.31.233
   skip-cert-verify: true
-- alpn:
-  - h3
-  auth_str: dongtaiwang.com
-  down: '20'
-  name: 🇺🇸US_2|1.3MB/s
-  obfs: ''
-  port: 35678
-  protocol: ''
-  server: 204.202.24.21
-  skip-cert-verify: true
-  sni: ''
-  type: hysteria
-  up: '20'
-  disable-sni: true
-  auth-str: dongtaiwang.com
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇺🇸US_4|1.7MB/s
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 68.67.199.70
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
 - name: 罗马尼亚-004 |1.3MB/s
   type: http
   server: 193.176.84.36
@@ -153,11 +149,13 @@ proxies:
   tls: true
   udp: true
   sni: www.bing.com
-- name: 🇳🇱 Netherlands 47
+- name: 🇫🇷 France 08
   type: hysteria2
-  server: 171.22.183.158
-  port: 42848
-  password: 04920673-035c-410d-94e4-5b1469d3fb6f
+  server: 62.210.7.139
+  port: 60111
+  password: github.com/Alvin9999-newpac/fanqiang
+  sni: t.me
+  skip-cert-verify: true
 - name: 🇯🇵 日本 | JPN 2
   server: 45.143.234.187
   port: 443
@@ -172,14 +170,20 @@ proxies:
   client-fingerprint: firefox
   network: tcp
   udp: true
-- name: 🇳🇱NL_1|1.6MB/s
-  password: None
-  port: 9002
-  server: 84.17.47.148
+- alpn:
+  - h3
+  auth_str: dongtaiwang.com
+  down: '20'
+  name: 🇺🇸US_5|1.1MB/s
+  obfs: ''
+  port: 25674
+  protocol: ''
+  server: 137.175.82.41
   skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
+  sni: bing.com
+  type: hysteria
+  up: '20'
+  auth-str: dongtaiwang.com
 - name: 罗马尼亚-005 |1.2MB/s
   type: http
   server: 193.176.84.32
@@ -187,12 +191,12 @@ proxies:
   skip-cert-verify: true
   tls: true
   sni: www.bing.com
-- name: 🇫🇷 France 36
+- name: 🇫🇷 France 10
   type: hysteria2
-  server: 62.210.7.139
-  port: 60111
+  server: 62.210.147.2
+  port: 43115
   password: github.com/Alvin9999-newpac/fanqiang
-  sni: 62.210.7.139
+  sni: www.microsoft.com
   skip-cert-verify: true
 - name: 🇸🇬 新加坡 | SGP 3
   server: 18.136.202.250
@@ -208,14 +212,22 @@ proxies:
   client-fingerprint: chrome
   network: tcp
   udp: true
-- name: 🇨🇿CZ_1|1.3MB/s
-  port: 443
-  server: 185.216.35.66
-  skip-cert-verify: true
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇺🇸US_7|620KB/s
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 38.91.106.78
   tls: true
-  type: http
+  type: vless
   udp: true
-  x-toolall-mihomo: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  servername: cloudflare.com
 - name: 罗马尼亚-006 |1.1MB/s
   type: http
   server: 193.176.84.40
@@ -223,12 +235,12 @@ proxies:
   skip-cert-verify: true
   tls: true
   sni: www.bing.com
-- name: 🇫🇷 France 40
+- name: 🇺🇸 United States 22
   type: hysteria2
-  server: 2001:bc8:32d7:17b::6
-  port: 22000
-  password: dongtaiwang.com
-  sni: www.microsoft.com
+  server: 129.153.202.120
+  port: 443
+  password: 7afc60e328294e377a62701d4678e4d0
+  sni: www.bing.com
   skip-cert-verify: true
 - name: 🇸🇬 新加坡 | SGP
   server: sg2.spread-dev.com
@@ -248,13 +260,20 @@ proxies:
     headers:
       Host: sg2.spread-dev.com
   udp: true
-- name: 🇳🇱NL_2|1.7MB/s
-  port: 19362
-  server: 51.159.225.197
+- alpn:
+  - h3
+  auth_str: dongtaiwang.com
+  down: '55'
+  name: 🇺🇸US_8|728KB/s
+  obfs: ''
+  port: 25672
+  protocol: ''
+  server: 137.175.82.43
   skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
+  sni: bing.com
+  type: hysteria
+  up: '11'
+  auth-str: dongtaiwang.com
 - name: 罗马尼亚-007 |1.1MB/s|TK-RO|GPT⁺-RO|GM-RO
   type: http
   server: 193.176.84.30
@@ -262,12 +281,12 @@ proxies:
   skip-cert-verify: true
   tls: true
   sni: www.bing.com
-- name: 🇳🇱 Netherlands 79
+- name: 🇫🇷 France 50
   type: hysteria2
-  server: 50.7.38.243
-  port: 443
-  password: d4ca9415f0eac7897472e1e5b86d2e96
-  sni: promo.betust.net
+  server: 2001:bc8:32d7:17b::11
+  port: 22000
+  password: dongtaiwang.com
+  sni: www.microsoft.com
   skip-cert-verify: true
 - type: ss
   name: 🇯🇵JP日本丨yoyapai.com (4)
@@ -278,15 +297,21 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
-- name: 🇳🇱NL_3|684KB/s
-  password: 'null'
-  port: 9002
-  server: 84.17.47.125
+- alpn:
+  - h3
+  auth_str: dongtaiwang.com
+  down: '55'
+  name: 🇺🇸US_10|717KB/s
+  obfs: ''
+  port: 45678
+  protocol: ''
+  server: 137.175.82.41
   skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
+  sni: ''
+  type: hysteria
+  up: '11'
+  disable-sni: true
+  auth-str: dongtaiwang.com
 - name: 罗马尼亚-008 |1.0MB/s
   type: http
   server: 193.176.84.26
@@ -294,12 +319,12 @@ proxies:
   skip-cert-verify: true
   tls: true
   sni: www.bing.com
-- name: 🇫🇷 France 02
+- name: 🇳🇱 Netherlands 01
   type: ss
-  server: 79.137.99.183
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  server: 108.181.124.226
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: 6daLqV3AjUb3
   udp: true
 - name: 🇸🇬 新加坡 | SGP 2
   server: sg-sg-003.superfast-vpn.com
@@ -315,12 +340,12 @@ proxies:
   client-fingerprint: chrome
   network: tcp
   udp: true
-- name: 🇳🇱NL_4|644KB/s
-  port: 9002
-  server: 84.17.47.125
-  skip-cert-verify: true
-  tls: true
-  type: http
+- cipher: chacha20-ietf-poly1305
+  name: ❓Other_1|1.5MB/s
+  password: bAXUAxdMDugtgSGpm2JAzD
+  port: 21853
+  server: 213.109.147.121
+  type: ss
   udp: true
 - name: 罗马尼亚-009 |1.0MB/s
   type: http
@@ -329,12 +354,12 @@ proxies:
   skip-cert-verify: true
   tls: true
   sni: www.bing.com
-- name: 🇫🇷 France 03
+- name: 🇳🇱 Netherlands 03
   type: ss
-  server: 38.109.228.65
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  server: lists.damnsanket.link
+  port: 48048
+  cipher: chacha20-ietf-poly1305
+  password: FDKQkKoUQwkcm4V4ysPLL894ZVevZujsBSw8iTzyRpdngc86FMNbWH18knxqgUJfRCTYMVZSSutTYYKTzjgfxttmLiACttBy
   udp: true
 - name: 🇯🇵 日本 | JPN
   server: 35.78.169.69
@@ -352,15 +377,21 @@ proxies:
     headers:
       Host: magic-c1j.pages.dev
   udp: true
-- name: 🇳🇱NL_5|1.6MB/s
-  password: 'null'
-  port: 9002
-  server: 84.17.47.150
+- alpn:
+  - h3
+  auth_str: dongtaiwang.com
+  down: '55'
+  name: 🇺🇸US_13|906KB/s
+  obfs: ''
+  port: 25671
+  protocol: ''
+  server: 137.175.82.42
   skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
+  sni: ''
+  type: hysteria
+  up: '11'
+  disable-sni: true
+  auth-str: dongtaiwang.com
 - name: 罗马尼亚-010 |1020KB/s
   type: http
   server: 193.176.84.22
@@ -368,9 +399,42 @@ proxies:
   skip-cert-verify: true
   tls: true
   sni: www.bing.com
-- name: 🇦🇹 Austria 01
+- name: 🇨🇭 Switzerland 01
   type: ss
-  server: 82.110.60.9
+  server: 149.50.214.5
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- type: vmess
+  name: 🇺🇸US美国
+  server: 158.173.6.208
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸US_16|1.3MB/s
+  password: 75bPoRcB
+  port: 62000
+  server: 216.132.114.27
+  skip-cert-verify: true
+  type: socks5
+  username: JzufiJ62
+- name: 罗马尼亚-011 |968KB/s
+  type: http
+  server: 193.176.84.37
+  port: 9002
+  skip-cert-verify: true
+  tls: true
+  sni: www.bing.com
+- name: 🇬🇧 United Kingdom 01
+  type: ss
+  server: 38.114.120.4
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -386,31 +450,41 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
   udp: true
-- name: 🇷🇴RO_1|701KB/s
-  password: None
-  port: 9002
-  server: 193.176.84.21
-  skip-cert-verify: true
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  name: 🇪🇪EE_1|1.4MB/s
+  network: xhttp
+  port: 8443
+  server: 132.243.65.220
   tls: true
-  type: http
+  type: vless
   udp: true
-- name: 罗马尼亚-011 |968KB/s
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  xhttp-opts:
+    mode: packet-up
+    path: /connect
+  xudp: true
+  servername: ee3.relayhub.icu
+- name: 罗马尼亚-012 |943KB/s
   type: http
-  server: 193.176.84.37
+  server: 193.176.84.34
   port: 9002
   skip-cert-verify: true
   tls: true
   sni: www.bing.com
-- name: 🇳🇱 Netherlands 01
+- name: 🇫🇷 France 01
   type: ss
-  server: 82.38.31.187
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
+  server: 23.162.152.101
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - type: vmess
-  name: 🇺🇸US美国
-  server: 158.173.6.208
+  name: 🇺🇸US美国 (4)
+  server: 158.173.4.208
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   cipher: auto
@@ -420,26 +494,30 @@ proxies:
   servername: xmfhlpy.com
   sni: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇳🇱NL_7|1.4MB/s
-  password: ''
-  port: 443
-  server: 149.36.51.129
+- alpn:
+  - h3
+  auth_str: dongtaiwang.com
+  down: '20'
+  name: 🇺🇸US_18|1.2MB/s
+  obfs: ''
+  port: 35678
+  protocol: ''
+  server: 204.202.24.21
   skip-cert-verify: true
-  tls: true
+  sni: www.bing.com
+  type: hysteria
+  up: '20'
+  auth-str: dongtaiwang.com
+- name: 罗马尼亚-013 |891KB/s
   type: http
-  udp: true
-  username: ''
-  x-toolall-mihomo: true
-- name: 罗马尼亚-012 |943KB/s
-  type: http
-  server: 193.176.84.34
+  server: 193.176.84.31
   port: 9002
   skip-cert-verify: true
   tls: true
   sni: www.bing.com
-- name: 🇳🇱 Netherlands 02
+- name: 🇨🇭 Switzerland 02
   type: ss
-  server: 95.155.131.99
+  server: 178.83.209.90
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -460,73 +538,13 @@ proxies:
     headers:
       Host: magic-c1j.pages.dev
   udp: true
-- name: 🇺🇸US_4|559KB/s
-  password: ''
-  port: 443
-  server: 149.88.21.129
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: ''
-  x-toolall-mihomo: true
-- name: 罗马尼亚-013 |891KB/s
-  type: http
-  server: 193.176.84.31
-  port: 9002
-  skip-cert-verify: true
-  tls: true
-  sni: www.bing.com
-- name: 🇳🇱 Netherlands 03
+- cipher: aes-256-gcm
+  name: 🇺🇸US_20|1.0MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 169.197.141.149
   type: ss
-  server: 82.38.31.46
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
   udp: true
-- type: vmess
-  name: 🇺🇸US美国 (4)
-  server: 158.173.4.208
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  cipher: auto
-  alterId: 0
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  sni: xmfhlpy.com
-  skip-cert-verify: false
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇬🇧GB_1|2.3MB/s
-  network: xhttp
-  port: 18443
-  server: yc-usa.usel.pro
-  tls: true
-  type: vless
-  udp: true
-  uuid: 45539bdd-e3d4-4104-b9f1-e46019c91615
-  xhttp-opts:
-    host: yc-origin-usa.usel.pro
-    mode: packet-up
-    no-grpc-header: true
-    path: /media/library/objects/
-    sc-max-each-post-bytes: 3000000
-    seq-key: chunk_id
-    seq-placement: query
-    session-key: auth
-    session-length: 16-32
-    session-placement: query
-    uplink-data-placement: body
-    uplink-http-method: GET
-    x-padding-bytes: 50-150
-    x-padding-header: X-Padding
-    x-padding-key: x_padding
-    x-padding-method: tokenish
-    x-padding-obfs-mode: true
-    x-padding-placement: header
-  xudp: true
-  servername: yc-origin-usa.usel.pro
 - name: 罗马尼亚-014 |768KB/s
   type: http
   server: 193.176.84.24
@@ -534,16 +552,13 @@ proxies:
   skip-cert-verify: true
   tls: true
   sni: www.bing.com
-- name: 🇫🇷 France 04
-  type: vmess
-  server: 178.92.58.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇳🇱 Netherlands 04
+  type: ss
+  server: 217.217.212.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  servername: xmfhlpy.com
 - name: 🇺🇸 美国 | USA 20
   server: 104.19.60.16
   port: 443
@@ -563,24 +578,19 @@ proxies:
       Host: rn.cc1209.sryze.cc
   udp: true
 - alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: none
-  name: 🇺🇸US_5|786KB/s
-  network: ws
-  port: 443
-  server: minimize-evenness.cdn-content.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 72a258a9-281d-41ae-a9d9-2247064923e0
-  ws-opts:
-    headers:
-      Host: minimize-evenness.cdn-content.com
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/68.0.3440.106 Safari/537.36
-    path: /ws
-  xudp: true
-  servername: minimize-evenness.cdn-content.com
+  - h3
+  auth_str: dongtaiwang.com
+  down: '55'
+  name: 🇺🇸US_21|1.3MB/s
+  obfs: ''
+  port: 25672
+  protocol: ''
+  server: 137.175.82.41
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  up: '11'
+  auth-str: dongtaiwang.com
 - name: 罗马尼亚-015 |731KB/s
   type: http
   server: 193.176.84.19
@@ -588,9 +598,9 @@ proxies:
   skip-cert-verify: true
   tls: true
   sni: www.bing.com
-- name: 🇳🇱 Netherlands 04
+- name: 🇳🇱 Netherlands 05
   type: ss
-  server: 82.38.31.178
+  server: 82.38.31.193
   port: 8080
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
@@ -613,23 +623,13 @@ proxies:
     headers:
       Host: rn.cc1209.sryze.cc
   udp: true
-- client-fingerprint: firefox
-  encryption: none
-  name: 🇺🇸US_6|3.3MB/s
-  network: ws
-  port: 443
-  server: 151.101.1.242
-  tls: true
-  type: vless
-  udp: true
-  uuid: 9b733a43-cf91-4ba0-bd76-6ca8b42e827a
-  ws-opts:
-    headers:
-      Host: piracy-android.video-streams.org
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/56.0.2924.87 Safari/537.36
-    path: /ws
-  xudp: true
-  servername: piracy-android.video-streams.org
+- name: 🇯🇵JP_1|1.3MB/s
+  password: EGJDy5Kg
+  port: 42000
+  server: 103.248.150.50
+  skip-cert-verify: true
+  type: socks5
+  username: paZFN3JA
 - name: 罗马尼亚-016 |639KB/s
   type: http
   server: 193.176.84.20
@@ -637,12 +637,12 @@ proxies:
   skip-cert-verify: true
   tls: true
   sni: www.bing.com
-- name: 🇳🇱 Netherlands 05
+- name: 🇫🇷 France 02
   type: ss
-  server: 82.38.31.201
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
+  server: 79.127.169.139
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇺🇸 美国 | USA 7
   server: 172.66.0.1
@@ -658,14 +658,6 @@ proxies:
     headers:
       Host: jlq1991.pages.dev
   udp: true
-- name: 🇷🇴RO_6|1.0MB/s
-  password: ''
-  port: 443
-  server: 185.163.110.194
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
 - name: 罗马尼亚-017 |622KB/s
   type: http
   server: 193.176.84.21
@@ -673,9 +665,9 @@ proxies:
   skip-cert-verify: true
   tls: true
   sni: www.bing.com
-- name: 🇮🇹 Italy 01
+- name: 🇳🇱 Netherlands 06
   type: ss
-  server: 202.50.253.36
+  server: 95.155.131.45
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -700,9 +692,9 @@ proxies:
   skip-cert-verify: true
   tls: true
   sni: www.bing.com
-- name: 🇳🇱 Netherlands 06
+- name: 🇫🇷 France 03
   type: ss
-  server: 95.155.131.18
+  server: 172.99.189.64
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -727,9 +719,9 @@ proxies:
   skip-cert-verify: true
   tls: true
   sni: www.bing.com
-- name: 🇬🇧 United Kingdom 01
+- name: 🇳🇱 Netherlands 07
   type: ss
-  server: 158.173.134.9
+  server: 95.155.131.99
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -754,9 +746,9 @@ proxies:
   skip-cert-verify: true
   tls: true
   sni: www.bing.com
-- name: 🇳🇱 Netherlands 07
+- name: 🇬🇧 United Kingdom 02
   type: ss
-  server: 89.222.112.204
+  server: 149.7.16.32
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -790,10 +782,10 @@ proxies:
     method: GET
     path:
     - /x
-- name: 🇦🇹 Austria 02
+- name: 🇮🇹 Italy 01
   type: ss
-  server: 154.47.19.43
-  port: 19999
+  server: 202.50.253.9
+  port: 2999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
@@ -829,12 +821,12 @@ proxies:
     method: GET
     path:
     - /x
-- name: 🇳🇱 Netherlands 08
+- name: 🇧🇪 Belgium 01
   type: ss
-  server: 193.29.139.198
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
+  server: 82.152.192.250
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇺🇸 美国 | USA 13
   server: 35.78.243.103
@@ -869,9 +861,9 @@ proxies:
     method: GET
     path:
     - /3x
-- name: 🇨🇭 Switzerland 01
+- name: 🇬🇧 United Kingdom 03
   type: ss
-  server: 79.127.184.89
+  server: 87.83.1.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -892,12 +884,12 @@ proxies:
   port: 9002
   skip-cert-verify: true
   tls: true
-- name: 🇳🇱 Netherlands 09
+- name: 🇬🇧 United Kingdom 04
   type: ss
-  server: 82.38.31.215
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
+  server: 172.99.190.149
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇺🇸 美国 | USA 14
   server: 38.246.235.82
@@ -919,12 +911,12 @@ proxies:
   port: 443
   skip-cert-verify: true
   tls: true
-- name: 🇬🇧 United Kingdom 02
+- name: 🇨🇭 Switzerland 03
   type: ss
-  server: 146.70.61.37
-  port: 8080
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
+  server: 82.153.233.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇺🇸 美国 | USA 18
   server: 204.202.24.20
@@ -945,34 +937,9 @@ proxies:
   port: 8090
   skip-cert-verify: true
   tls: true
-- name: 🇳🇱 Netherlands 10
+- name: 🇬🇧 United Kingdom 05
   type: ss
-  server: 95.155.131.135
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- type: vmess
-  name: 🇺🇸US美国 (2)
-  server: 76.9.109.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  cipher: auto
-  alterId: 0
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  sni: xmfhlpy.com
-  skip-cert-verify: false
-- name: 美国-007 |1.0MB/s|TK-US|GPT⁺-US
-  type: http
-  server: 138.199.35.198
-  port: 9002
-  skip-cert-verify: true
-  tls: true
-- name: 🇬🇧 United Kingdom 03
-  type: ss
-  server: 87.82.61.36
+  server: 38.114.120.172
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -990,18 +957,43 @@ proxies:
   alpn:
   - h3
   udp: true
+- name: 美国-007 |1.0MB/s|TK-US|GPT⁺-US
+  type: http
+  server: 138.199.35.198
+  port: 9002
+  skip-cert-verify: true
+  tls: true
+- name: 🇮🇹 Italy 02
+  type: ss
+  server: 202.50.253.27
+  port: 2999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- type: vmess
+  name: 🇺🇸US美国 (2)
+  server: 76.9.109.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
 - name: 荷兰-001 |2.1MB/s|TK-NL|GPT⁺-NL|GM-NL
   type: http
   server: 84.17.47.150
   port: 9002
   skip-cert-verify: true
   tls: true
-- name: 🇳🇱 Netherlands 11
+- name: 🇫🇷 France 04
   type: ss
-  server: 82.38.31.49
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
+  server: 23.162.152.22
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇳🇱 荷兰 | NLD 7
   server: 18.239.83.226
@@ -1025,9 +1017,9 @@ proxies:
   port: 23856
   skip-cert-verify: true
   tls: true
-- name: 🇫🇷 France 05
+- name: 🇮🇹 Italy 03
   type: ss
-  server: 46.105.222.154
+  server: 202.50.253.128
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -1052,12 +1044,12 @@ proxies:
   port: 443
   skip-cert-verify: true
   tls: true
-- name: 🇳🇱 Netherlands 12
+- name: 🇬🇧 United Kingdom 06
   type: ss
-  server: 82.38.31.61
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
+  server: 158.173.134.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇳🇱 荷兰 | NLD 8
   server: 18.239.83.65
@@ -1081,12 +1073,12 @@ proxies:
   port: 9002
   skip-cert-verify: true
   tls: true
-- name: 🇬🇧 United Kingdom 04
+- name: 🇪🇸 Spain 01
   type: ss
-  server: 38.114.120.48
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  server: 108.181.121.170
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: qItG8SueYQcP
   udp: true
 - name: 🇬🇧 英国 | GBR 6
   server: 18.239.83.186
@@ -1104,10 +1096,10 @@ proxies:
     host: uk.marzex-special.sbs
     mode: packet-up
   udp: true
-- name: 🇬🇧 United Kingdom 05
+- name: 🇮🇹 Italy 04
   type: ss
-  server: 172.99.190.111
-  port: 19999
+  server: 202.50.253.18
+  port: 2999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
@@ -1124,9 +1116,9 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
   network: tcp
-- name: 🇫🇷 France 06
+- name: 🇮🇹 Italy 05
   type: ss
-  server: 167.17.64.128
+  server: 202.50.253.36
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -1143,9 +1135,9 @@ proxies:
   xhttp-opts:
     path: /
   udp: true
-- name: 🇫🇷 France 07
+- name: 🇫🇷 France 05
   type: ss
-  server: 172.99.189.34
+  server: 38.109.228.144
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -1166,9 +1158,9 @@ proxies:
     host: uk.marzex-special.sbs
     mode: packet-up
   udp: true
-- name: 🇳🇱 Netherlands 13
+- name: 🇫🇷 France 06
   type: ss
-  server: 95.155.131.72
+  server: 167.17.64.128
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -1188,9 +1180,30 @@ proxies:
     path: /xiron
     headers:
       Host: xstack.mahanfixe.workers.dev
-- name: 🇭🇷 Croatia 01
+- name: 🇬🇧 United Kingdom 07
   type: ss
-  server: 82.47.142.18
+  server: 149.7.16.240
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- type: vless
+  name: 🇪🇸ES西班牙丨yoyapai.com
+  server: 196.196.148.85
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: true
+  servername: 5d0319t.nl7.h1clayd.click
+  sni: 5d0319t.nl7.h1clayd.click
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: 361d0dd59c70516f
+- name: 🇫🇷 France 07
+  type: ss
+  server: 167.17.64.89
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -1211,33 +1224,12 @@ proxies:
     path: /b8781628721c
     host: 19636dx.pl15.hollins.pics
   udp: true
-- name: 🇧🇪 Belgium 01
+- name: 🇵🇱 Poland 01
   type: ss
-  server: 82.152.192.87
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- type: vless
-  name: 🇪🇸ES西班牙丨yoyapai.com
-  server: 196.196.148.85
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: true
-  servername: 5d0319t.nl7.h1clayd.click
-  sni: 5d0319t.nl7.h1clayd.click
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: 361d0dd59c70516f
-- name: 🇮🇹 Italy 02
-  type: ss
-  server: 202.50.253.128
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  server: 217.30.10.44
+  port: 9041
+  cipher: aes-256-cfb
+  password: U6qnYRhfyDmn8sgn
   udp: true
 - type: vmess
   name: 🇮🇹IT意大利
@@ -1251,9 +1243,9 @@ proxies:
   servername: xmfhlpy.com
   sni: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇳🇴 Norway 01
+- name: 🇳🇱 Netherlands 11
   type: ss
-  server: 82.40.51.18
+  server: 217.217.212.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -1270,9 +1262,9 @@ proxies:
   servername: xmfhlpy.com
   sni: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇬🇧 United Kingdom 06
+- name: 🇪🇸 Spain 02
   type: ss
-  server: 149.7.16.30
+  server: 151.247.78.36
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -1293,25 +1285,12 @@ proxies:
     host: uk.marzex-special.sbs
     mode: packet-up
   udp: true
-- name: 🇸🇪 Sweden 01
+- name: 🇵🇱 Poland 02
   type: ss
-  server: 45.159.13.18
+  server: 178.95.224.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 | FRA 4
-  server: 79.127.134.243
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱 Netherlands 14
-  type: ss
-  server: 82.38.31.190
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
 - name: 🇬🇧 英国 | GBR 2
   server: 18.239.83.214
@@ -1329,12 +1308,25 @@ proxies:
     host: uk.marzex-special.sbs
     mode: packet-up
   udp: true
-- name: 🇳🇱 Netherlands 15
+- name: 🇬🇧 United Kingdom 08
   type: ss
-  server: 108.181.124.226
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: 6daLqV3AjUb3
+  server: 142.202.51.73
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 | FRA 4
+  server: 79.127.134.243
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 Italy 06
+  type: ss
+  server: 57.131.27.21
+  port: 8388
+  cipher: aes-256-gcm
+  password: itzvpn@321
   udp: true
 - name: 🇳🇱 荷兰 | NLD 6
   server: 18.239.83.178
@@ -1350,9 +1342,9 @@ proxies:
     host: uk.marzex-special.sbs
     mode: packet-up
   udp: true
-- name: 🇵🇱 Poland 01
+- name: 🇵🇱 Poland 03
   type: ss
-  server: 178.95.224.18
+  server: 178.95.224.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -1367,12 +1359,12 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇳🇱 Netherlands 16
+- name: 🇨🇭 Switzerland 04
   type: ss
-  server: 82.38.31.214
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
+  server: 178.83.209.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇳🇱 荷兰 | NLD 2
   server: 31691bg.nl19.velvetoak.icu
@@ -1390,9 +1382,9 @@ proxies:
     grpc-mode: gun
     grpc-service-name: 4086b823c830
   udp: true
-- name: 🇬🇧 United Kingdom 07
+- name: 🇬🇧 United Kingdom 09
   type: ss
-  server: 38.114.120.100
+  server: 172.99.190.54
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -1408,12 +1400,12 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
   udp: true
-- name: 🇬🇧 United Kingdom 08
+- name: 🇬🇧 United Kingdom 10
   type: ss
-  server: 185.176.206.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  server: 98.98.207.163
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
   udp: true
 - name: 🇳🇱 荷兰 | NLD 3
   server: 18.239.83.151
@@ -1427,9 +1419,9 @@ proxies:
   xhttp-opts:
     path: /
   udp: true
-- name: 🇸🇪 Sweden 02
+- name: 🇫🇷 France 09
   type: ss
-  server: 151.247.88.18
+  server: 172.99.189.13
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -1450,9 +1442,9 @@ proxies:
     host: uk.marzex-special.sbs
     mode: packet-up
   udp: true
-- name: 🇬🇧 United Kingdom 09
+- name: 🇳🇱 Netherlands 12
   type: ss
-  server: 87.83.1.9
+  server: 147.90.31.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -1473,9 +1465,9 @@ proxies:
     host: uk.marzex-special.sbs
     mode: packet-up
   udp: true
-- name: 🇫🇷 France 08
+- name: 🇧🇪 Belgium 02
   type: ss
-  server: 38.109.228.244
+  server: 82.152.192.103
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -1496,9 +1488,9 @@ proxies:
     host: uk.marzex-special.sbs
     mode: packet-up
   udp: true
-- name: 🇨🇿 Czechia 01
+- name: 🇳🇱 Netherlands 13
   type: ss
-  server: 152.233.16.130
+  server: 95.155.131.117
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -1519,9 +1511,9 @@ proxies:
     host: uk.marzex-special.sbs
     mode: packet-up
   udp: true
-- name: 🇳🇱 Netherlands 17
+- name: 🇮🇹 Italy 07
   type: ss
-  server: 217.217.212.9
+  server: 202.50.253.65
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -1538,9 +1530,9 @@ proxies:
   servername: xmfhlpy.com
   sni: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇳🇱 Netherlands 18
+- name: 🇬🇧 United Kingdom 11
   type: ss
-  server: 217.217.212.45
+  server: 87.82.61.126
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -1557,9 +1549,9 @@ proxies:
   xhttp-opts:
     path: /
   udp: true
-- name: 🇬🇧 United Kingdom 10
+- name: 🇭🇷 Croatia 01
   type: ss
-  server: 87.82.61.63
+  server: 82.47.142.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -1575,166 +1567,47 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
   udp: true
-- name: 🇪🇸 Spain 01
+- name: 🇨🇭 Switzerland 05
   type: ss
-  server: 80.174.120.9
+  server: 178.83.209.45
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇬🇧 United Kingdom 11
+- name: 🇨🇭 Switzerland 06
   type: ss
-  server: 87.82.61.72
+  server: 82.153.233.54
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇮🇹 Italy 03
+- name: 🇫🇷 France 11
   type: ss
-  server: 202.50.253.72
-  port: 2999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇵🇹 Portugal 01
-  type: ss
-  server: 185.222.203.18
+  server: 46.105.222.155
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇳🇱 Netherlands 19
+- name: 🇫🇷 France 12
   type: ss
-  server: 82.38.31.202
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇪🇸 Spain 02
-  type: ss
-  server: 93.177.115.72
+  server: 38.109.228.74
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇳🇱 Netherlands 20
+- name: 🇫🇷 France 13
   type: ss
-  server: 82.38.31.162
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-- name: 🇮🇹 Italy 04
-  type: ss
-  server: 202.50.253.99
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇪 Belgium 02
-  type: ss
-  server: 82.152.192.60
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 Sweden 03
-  type: ss
-  server: 151.247.88.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 France 09
-  type: ss
-  server: 178.93.91.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 France 10
-  type: ss
-  server: 178.92.58.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 Sweden 04
-  type: ss
-  server: 151.247.88.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇳🇱 Netherlands 22
-  type: ss
-  server: 217.217.212.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 United Kingdom 12
-  type: ss
-  server: 142.202.51.113
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇭🇷 Croatia 02
-  type: ss
-  server: 82.47.142.9
+  server: 167.17.64.195
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇧🇪 Belgium 03
   type: ss
-  server: 195.86.42.144
+  server: 188.191.111.59
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇳🇱 Netherlands 23
-  type: ss
-  server: 217.217.212.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇳🇱 Netherlands 24
-  type: ss
-  server: 217.217.212.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 Switzerland 03
-  type: ss
-  server: 178.83.209.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇪🇸 Spain 03
-  type: ss
-  server: 62.93.179.119
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 United Kingdom 13
-  type: ss
-  server: 149.7.16.202
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇳🇱 Netherlands 25
-  type: ss
-  server: 82.38.31.48
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
   udp: true
 - name: 🇧🇪 Belgium 04
   type: ss
@@ -1743,16 +1616,16 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇫🇷 France 11
+- name: 🇳🇱 Netherlands 14
   type: ss
-  server: 167.17.64.238
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  server: 193.29.139.235
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
   udp: true
-- name: 🇳🇱 Netherlands 26
+- name: 🇨🇭 Switzerland 07
   type: vmess
-  server: 82.23.165.69
+  server: 178.83.209.96
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1760,93 +1633,73 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
-- name: 🇮🇹 Italy 05
+  client-fingerprint: firefox
+- name: 🇳🇱 Netherlands 15
   type: ss
-  server: 202.50.253.45
-  port: 2999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 France 12
-  type: ss
-  server: 23.162.152.22
+  server: 95.155.131.54
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇮🇹 Italy 06
+- name: 🇳🇱 Netherlands 17
   type: ss
-  server: 202.50.253.36
-  port: 2999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇪 Belgium 05
-  type: ss
-  server: 82.152.192.53
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇳🇱 Netherlands 27
-  type: ss
-  server: 82.38.31.191
+  server: 82.38.31.217
   port: 8080
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-- name: 🇳🇱 Netherlands 28
+- name: 🇫🇷 France 14
   type: ss
-  server: 82.38.31.210
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇮🇹 Italy 07
-  type: ss
-  server: 81.22.36.18
+  server: 172.99.189.227
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇳🇱 Netherlands 30
+- name: 🇨🇭 Switzerland 08
   type: ss
-  server: 82.38.31.195
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇬🇧 United Kingdom 14
-  type: ss
-  server: 38.114.120.210
+  server: 79.127.184.89
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇬🇧 United Kingdom 15
+- name: 🇳🇱 Netherlands 18
   type: ss
-  server: 172.99.190.137
+  server: 95.155.131.135
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇪🇸 Spain 04
+- name: 🇫🇷 France 15
   type: ss
-  server: 93.177.115.54
+  server: 172.99.189.248
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇳🇱 Netherlands 31
+- name: 🇳🇱 Netherlands 20
   type: ss
-  server: 82.38.31.216
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
+  server: 95.155.131.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇳🇱 Netherlands 32
+- name: 🇫🇷 France 16
   type: ss
-  server: 89.222.112.210
+  server: 79.127.134.247
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 United Kingdom 12
+  type: ss
+  server: 38.114.120.191
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇪🇸 Spain 03
+  type: ss
+  server: 80.174.120.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -1854,97 +1707,153 @@ proxies:
 - name: 🇮🇹 Italy 08
   type: ss
   server: 202.50.253.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 Switzerland 05
-  type: ss
-  server: 82.153.233.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇪 Belgium 06
-  type: ss
-  server: 188.191.111.19
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇳🇱 Netherlands 33
-  type: ss
-  server: 82.38.31.192
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇮🇹 Italy 09
-  type: ss
-  server: 202.50.253.54
   port: 2999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇳🇱 Netherlands 34
+- name: 🇬🇧 United Kingdom 13
   type: ss
-  server: 178.83.185.156
+  server: 149.7.16.30
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 Italy 09
+  type: ss
+  server: 202.50.253.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇱 Netherlands 21
+  type: ss
+  server: 193.29.139.198
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇬🇧 United Kingdom 14
+  type: ss
+  server: 149.7.16.145
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 Switzerland 09
+  type: ss
+  server: 79.127.184.78
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇪 Belgium 05
+  type: ss
+  server: 82.152.192.39
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 France 17
+  type: ss
+  server: 46.105.222.154
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 Italy 10
+  type: ss
+  server: 202.50.253.20
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 Italy 11
+  type: ss
+  server: 202.50.253.29
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 United Kingdom 15
+  type: ss
+  server: 185.176.206.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇱 Netherlands 23
+  type: ss
+  server: 82.38.31.216
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇳🇱 Netherlands 24
+  type: ss
+  server: 82.38.31.185
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇬🇧 United Kingdom 16
+  type: ss
+  server: 142.202.51.94
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇱 Netherlands 25
+  type: ss
+  server: 82.38.31.183
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇳🇱 Netherlands 26
+  type: ss
+  server: 217.217.212.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇹 Austria 01
+  type: ss
+  server: 31.77.117.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇱 Netherlands 27
+  type: ss
+  server: 82.38.31.47
   port: 8080
   cipher: chacha20-ietf-poly1305
   password: oZIoA69Q8yhcQV8ka3Pa3A
   udp: true
-- name: 🇫🇷 France 13
+- name: 🇬🇧 United Kingdom 17
   type: ss
-  server: 178.92.58.36
+  server: 38.114.120.5
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇭 Switzerland 06
+- name: 🇬🇧 United Kingdom 18
   type: ss
-  server: 178.83.209.171
+  server: 172.99.190.137
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇳🇱 Netherlands 35
+- name: 🇫🇷 France 18
   type: ss
-  server: 82.38.31.212
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇳🇱 Netherlands 36
-  type: ss
-  server: 82.38.31.193
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇺🇸 United States 01
-  type: ss
-  server: 67.220.95.70
+  server: 38.109.228.142
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇭 Switzerland 07
-  type: ss
-  server: 149.50.214.5
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 United Kingdom 16
-  type: ss
-  server: 142.202.51.30
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇳🇱 Netherlands 37
+- name: 🇳🇱 Netherlands 28
   type: vmess
-  server: 82.23.165.51
+  server: 82.23.165.24
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1952,221 +1861,61 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
-- name: 🇬🇧 United Kingdom 17
+- name: 🇳🇱 Netherlands 29
   type: ss
-  server: 172.99.190.13
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇪 Belgium 07
-  type: ss
-  server: 82.152.192.39
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇳🇱 Netherlands 38
-  type: ss
-  server: 89.222.112.203
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 United Kingdom 18
-  type: ss
-  server: 141.98.101.181
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-- name: 🇫🇷 France 14
-  type: ss
-  server: 38.109.228.110
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇳🇱 Netherlands 39
-  type: ss
-  server: 82.38.31.35
+  server: 82.38.31.218
   port: 8080
   cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
+  password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-- name: 🇺🇸 United States 02
+- name: 🇮🇹 Italy 12
   type: ss
-  server: 169.197.141.210
+  server: 202.50.253.45
+  port: 2999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇪 Belgium 06
+  type: ss
+  server: 195.86.42.144
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇪🇸 Spain 04
+  type: ss
+  server: 93.177.115.36
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇬🇧 United Kingdom 19
   type: ss
-  server: 146.70.61.18
-  port: 8080
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  udp: true
-- name: 🇳🇱 Netherlands 40
-  type: ss
-  server: 82.38.31.156
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-- name: 🇳🇱 Netherlands 41
-  type: ss
-  server: 95.155.131.117
+  server: 87.82.61.27
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇬🇧 United Kingdom 20
   type: ss
-  server: 141.98.101.182
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-- name: 🇫🇷 France 15
-  type: ss
-  server: 23.162.152.101
+  server: 87.82.61.99
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇫🇷 France 16
-  type: vmess
-  server: 167.17.64.54
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: 🇬🇧 United Kingdom 21
+- name: 🇮🇹 Italy 13
   type: ss
-  server: 172.99.190.19
+  server: 202.50.253.38
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇳🇱 Netherlands 42
+- name: 🇳🇱 Netherlands 30
   type: ss
-  server: 89.222.112.211
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 United States 03
-  type: ss
-  server: 38.91.101.42
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇳🇱 Netherlands 43
-  type: ss
-  server: 82.38.31.200
+  server: 82.38.31.219
   port: 8080
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇫🇷 France 17
-  type: ss
-  server: 79.127.169.139
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇳🇱 Netherlands 44
-  type: ss
-  server: 82.38.31.182
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇮🇪 Ireland 01
-  type: ss
-  server: 151.245.149.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 France 18
-  type: vmess
-  server: 23.162.152.127
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: 🇫🇮 Finland 01
-  type: ss
-  server: 107.149.35.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 Switzerland 08
-  type: ss
-  server: 79.127.184.78
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 United States 04
-  type: ss
-  server: 23.154.136.104
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇪 Belgium 08
-  type: ss
-  server: 82.152.192.32
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇳🇱 Netherlands 45
-  type: ss
-  server: 82.38.31.181
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇬🇧 United Kingdom 22
-  type: ss
-  server: 172.99.190.225
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇳🇱 Netherlands 46
-  type: ss
-  server: 95.155.131.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 France 19
-  type: ss
-  server: 38.109.228.142
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 Switzerland 09
-  type: ss
-  server: 82.153.233.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇫🇷 France 20
   type: ss
@@ -2175,30 +1924,341 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇬🇧 United Kingdom 23
+- name: 🇳🇱 Netherlands 31
   type: ss
-  server: 38.114.120.242
+  server: 82.38.31.180
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇳🇱 Netherlands 32
+  type: ss
+  server: 82.38.31.203
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇬🇧 United Kingdom 21
+  type: ss
+  server: 87.82.61.36
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇵🇱 Poland 02
+- name: 🇺🇸 United States 01
   type: ss
-  server: 178.95.224.9
+  server: 38.91.100.50
   port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇪 Belgium 07
+  type: ss
+  server: 188.191.111.29
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇱 Netherlands 33
+  type: ss
+  server: 82.38.31.200
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇮🇹 Italy 14
+  type: ss
+  server: 202.50.253.36
+  port: 2999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇫🇷 France 21
   type: ss
-  server: 162.19.82.57
+  server: 38.109.228.250
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇬🇧 United Kingdom 24
+- name: 🇮🇪 Ireland 01
   type: ss
-  server: 87.82.61.99
+  server: 151.245.149.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 Sweden 01
+  type: ss
+  server: 62.93.166.143
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇱 Netherlands 34
+  type: ss
+  server: 82.38.31.210
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇳🇱 Netherlands 35
+  type: ss
+  server: 82.23.165.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇱 Netherlands 36
+  type: ss
+  server: 216.172.144.199
+  port: 40643
+  cipher: chacha20-ietf-poly1305
+  password: Xd4G9xn7AgT88msCYC9MZfavMUqd3dWFNAvswi6KfaD9YcexptMbPn4cSECEMzDgvAMomAWJHyweqJer99ssMVYGH6TK8k4c
+  udp: true
+- name: 🇬🇧 United Kingdom 22
+  type: ss
+  server: 149.7.16.122
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇪 Belgium 08
+  type: ss
+  server: 82.152.192.194
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇪 Ireland 02
+  type: ss
+  server: 151.245.149.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 Italy 15
+  type: ss
+  server: 202.50.253.101
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 United Kingdom 23
+  type: ss
+  server: 87.82.61.90
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇱 Netherlands 37
+  type: ss
+  server: 95.155.131.171
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 France 22
+  type: vmess
+  server: 178.92.58.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 🇳🇱 Netherlands 38
+  type: ss
+  server: 217.217.212.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇹 Austria 02
+  type: ss
+  server: 154.47.19.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 United States 02
+  type: ss
+  server: 142.202.48.12
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 United States 03
+  type: ss
+  server: 38.107.226.140
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 United States 04
+  type: ss
+  server: 67.220.95.127
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 Italy 16
+  type: ss
+  server: 202.50.253.47
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 France 24
+  type: ss
+  server: 178.92.58.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇱 Netherlands 39
+  type: ss
+  server: 95.155.131.90
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 United States 05
+  type: ss
+  server: 172.111.38.170
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 Switzerland 10
+  type: ss
+  server: 178.83.209.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇱 Israel 01
+  type: ss
+  server: 169.150.248.97
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 Switzerland 11
+  type: ss
+  server: 82.153.233.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 United States 06
+  type: ss
+  server: 38.107.226.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 France 25
+  type: ss
+  server: 178.93.91.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 United States 07
+  type: ss
+  server: 142.202.49.80
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇪🇸 Spain 05
+  type: ss
+  server: 93.177.115.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 France 26
+  type: ss
+  server: 38.109.228.110
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 United States 08
+  type: ss
+  server: 172.111.38.241
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 France 27
+  type: ss
+  server: 178.93.91.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇱 Netherlands 40
+  type: ss
+  server: 82.38.31.187
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇺🇸 United States 09
+  type: ss
+  server: 185.155.103.209
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇪🇸 Spain 06
+  type: ss
+  server: 62.93.179.119
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇱 Netherlands 41
+  type: ss
+  server: 82.38.31.179
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇺🇸 United States 10
+  type: ss
+  server: 172.111.38.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 Italy 17
+  type: ss
+  server: 202.50.253.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇱 Netherlands 42
+  type: ss
+  server: 95.155.131.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 United States 11
+  type: ss
+  server: 216.106.183.133
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 United States 12
+  type: ss
+  server: 216.106.183.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -2210,212 +2270,107 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇵🇱 Poland 03
+- name: 🇺🇸 United States 13
   type: ss
-  server: 84.20.4.84
+  server: 142.202.48.122
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 United States 05
+- name: 🇳🇱 Netherlands 43
   type: ss
-  server: 67.220.95.74
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 Italy 10
-  type: ss
-  server: 202.50.253.65
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇪 Belgium 10
-  type: ss
-  server: 188.191.111.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 Switzerland 10
-  type: ss
-  server: 82.153.233.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 France 22
-  type: ss
-  server: 46.105.222.153
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇪🇸 Spain 05
-  type: ss
-  server: 151.247.78.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 United States 06
-  type: ss
-  server: 172.111.38.112
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 United Kingdom 25
-  type: ss
-  server: 172.99.190.149
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 United Kingdom 26
-  type: ss
-  server: 87.82.61.126
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇪🇸 Spain 06
-  type: ss
-  server: 151.247.78.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 Sweden 05
-  type: ss
-  server: 151.247.88.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 France 23
-  type: ss
-  server: 167.17.64.22
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇹 Austria 03
-  type: ss
-  server: 152.53.1.57
-  port: 8388
-  cipher: chacha20-ietf-poly1305
-  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
-  udp: true
-- name: 🇳🇱 Netherlands 48
-  type: ss
-  server: 82.38.31.157
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  udp: true
-- name: 🇨🇭 Switzerland 11
-  type: ss
-  server: 178.83.209.126
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇪🇸 Spain 07
-  type: ss
-  server: 108.181.121.170
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: qItG8SueYQcP
-  udp: true
-- name: 🇬🇧 United Kingdom 27
-  type: ss
-  server: 172.99.190.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 United Kingdom 28
-  type: ss
-  server: 38.114.120.177
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇳🇱 Netherlands 49
-  type: ss
-  server: 82.38.31.183
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  udp: true
-- name: 🇳🇱 Netherlands 50
-  type: ss
-  server: 89.222.112.198
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 France 24
-  type: ss
-  server: 38.109.228.121
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 Italy 11
-  type: ss
-  server: 202.50.253.38
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 France 25
-  type: ss
-  server: 38.109.228.202
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 United States 07
-  type: ss
-  server: 38.91.100.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 United States 08
-  type: ss
-  server: 38.107.226.88
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇳🇱 Netherlands 51
-  type: ss
-  server: 82.38.31.218
+  server: 82.38.31.205
   port: 8080
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
 - name: 🇨🇭 Switzerland 12
   type: ss
-  server: 178.83.209.135
+  server: 178.83.209.126
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 United States 09
+- name: 🇸🇪 Sweden 02
   type: ss
-  server: 67.220.85.84
+  server: 45.159.13.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇳🇱 Netherlands 52
+- name: 🇫🇷 France 28
+  type: ss
+  server: 172.99.189.142
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 United States 14
+  type: ss
+  server: 38.91.100.42
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 Italy 18
+  type: ss
+  server: 81.22.36.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 France 29
+  type: ss
+  server: 46.105.222.157
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 United States 15
+  type: ss
+  server: 169.197.141.57
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇪🇸 Spain 07
+  type: ss
+  server: 151.247.78.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 Switzerland 13
+  type: ss
+  server: 208.69.78.133
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: ncIkubmoDGslAA
+  udp: true
+- name: 🇺🇸 United States 16
+  type: ss
+  server: 67.220.95.74
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇱 Netherlands 44
+  type: ss
+  server: 82.38.31.198
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇬🇧 United Kingdom 24
+  type: ss
+  server: 87.82.61.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇱 Netherlands 45
   type: vmess
-  server: 217.217.212.33
+  server: 147.90.31.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -2423,163 +2378,209 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
-- name: 🇳🇱 Netherlands 53
+  client-fingerprint: chrome
+- name: 🇺🇸 United States 17
   type: ss
-  server: 193.29.139.132
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
+  server: 38.91.101.47
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇳🇱 Netherlands 54
+- name: 🇧🇪 Belgium 10
   type: ss
-  server: 23.230.52.119
-  port: 42878
-  cipher: chacha20-ietf-poly1305
-  password: ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu
+  server: 188.191.111.49
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 United Kingdom 25
+  type: ss
+  server: 172.99.190.252
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇧🇪 Belgium 11
   type: ss
-  server: 82.152.192.194
+  server: 82.152.192.87
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇭 Switzerland 13
+- name: 🇸🇪 Sweden 03
   type: ss
-  server: 82.153.233.27
+  server: 151.247.88.27
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇫🇷 France 26
+- name: 🇸🇪 Sweden 04
   type: ss
-  server: 167.17.64.237
+  server: 151.247.88.63
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇭 Switzerland 14
   type: ss
-  server: 79.127.184.76
+  server: 178.94.213.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇳🇱 Netherlands 55
+- name: 🇺🇸 United States 18
   type: ss
-  server: 188.221.171.18
+  server: 38.86.135.127
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇹 Austria 03
+  type: ss
+  server: 154.47.19.33
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 France 30
+  type: ss
+  server: 167.17.64.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 United Kingdom 26
+  type: ss
+  server: 38.114.120.100
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 United Kingdom 27
+  type: ss
+  server: 149.7.16.86
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇱 Netherlands 46
+  type: vmess
+  server: 217.217.212.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 🇬🇧 United Kingdom 28
+  type: ss
+  server: 87.82.61.117
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 Italy 19
+  type: ss
+  server: 202.50.253.81
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇬🇧 United Kingdom 29
   type: ss
-  server: 149.7.16.240
+  server: 87.83.1.45
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇳🇱 Netherlands 56
+- name: 🇸🇪 Sweden 05
   type: ss
-  server: 95.155.131.90
+  server: 151.247.88.36
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 United States 10
+- name: 🇺🇸 United States 19
   type: ss
-  server: 38.91.100.149
+  server: 142.202.48.44
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇧🇪 Belgium 12
+- name: 🇺🇸 United States 20
   type: ss
-  server: 82.152.192.242
+  server: 38.91.100.77
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇬🇧 United Kingdom 30
+- name: 🇫🇷 France 31
   type: ss
-  server: 38.114.120.42
+  server: 167.17.64.3
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇬🇧 United Kingdom 31
+- name: 🇦🇹 Austria 04
   type: ss
-  server: 149.7.16.241
+  server: 154.47.19.43
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇳🇱 Netherlands 57
+- name: 🇳🇱 Netherlands 47
   type: ss
-  server: 82.38.31.206
+  server: 82.38.31.181
   port: 8080
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
   udp: true
-- name: 🇮🇹 Italy 12
+- name: 🇫🇷 France 32
   type: ss
-  server: 202.50.253.108
-  port: 2999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 United States 11
-  type: ss
-  server: 38.91.101.71
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 United Kingdom 32
-  type: ss
-  server: 87.82.61.54
+  server: 178.92.58.27
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇭 Switzerland 15
   type: ss
+  server: 82.153.233.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 Italy 20
+  type: ss
+  server: 202.50.253.72
+  port: 2999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇦 Canada 01
+  type: ss
+  server: 178.93.212.225
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇱 Netherlands 48
+  type: ss
+  server: 178.83.185.156
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+- name: 🇬🇧 United Kingdom 30
+  type: ss
+  server: 38.114.120.15
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 Switzerland 16
+  type: ss
   server: 79.127.184.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 United Kingdom 33
-  type: ss
-  server: 87.83.1.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 United States 12
-  type: ss
-  server: 172.111.38.71
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 United Kingdom 34
-  type: ss
-  server: 38.114.120.5
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 United States 13
-  type: ss
-  server: 68.233.32.21
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇪 Belgium 13
-  type: ss
-  server: 82.152.192.250
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
